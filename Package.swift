@@ -7,7 +7,7 @@ let package = Package(
     name: "LimelightSDKAppLovinAdapter",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v12),
+        .iOS(.v15),
     ],
     products: [
         .library(
@@ -16,14 +16,14 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/Limelight/limelight-sdk-spm.git", .upToNextMajor(from: "0.1.0")),
+        .package(url: "https://github.com/ProjectLimelight/limelight-sdk-spm.git", .upToNextMajor(from: "1.4.20")),
         .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", .upToNextMajor(from: "13.0.0")),
     ],
     targets: [
         .binaryTarget(
             name: "LimelightSDKAppLovinAdapter",
-            url: "https://limelight-sdk.s3.amazonaws.com/iOS/LimelightSDKAppLovinAdapter/0.1.2/LimelightSDKAppLovinAdapter.xcframework.zip",
-            checksum: "4294ec224d182dba2854e2133069f0cc1f9b54304880c3dd7e51eb54bf0fee6d",
+            url: "https://limelight-sdk.s3.amazonaws.com/iOS/LimelightSDKAppLovinAdapter/1.4.20/LimelightSDKAppLovinAdapter.xcframework.zip",
+            checksum: "e3b7e9215ccd2d90847f455556b8f69c072679d06340570a7285b723904bccb9",
         ),
         .target(
             name: "LimelightSDKAppLovinAdapterResources",
